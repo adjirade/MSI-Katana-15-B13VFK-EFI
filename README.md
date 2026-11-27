@@ -1,7 +1,7 @@
 # EFI — OpenCore untuk MSI Katana 15 B13VFK
 
 Salinan **apa adanya** dari `EFI/` di ESP (`disk0s1`, volume `NO NAME`) per 27 November
-2026, setelah picker dikembalikan ke tema yang benar. Isinya 482 berkas / 78 MB, termasuk
+2026, setelah picker dikembalikan ke tema yang benar. Isinya ±480 berkas / 78 MB, termasuk
 folder `Microsoft/` (boot Windows) yang tidak dipakai OpenCore.
 
 ```
