@@ -2297,7 +2297,7 @@
 				<key>BundlePath</key>
 				<string>AMFIPresence.kext</string>
 				<key>Comment</key>
-				<string>fakedAMFI 1.0.0 (f9d3aff) - restores AMFI TCC entitlement hardening</string>
+				<string>fakedAMFI 1.9.4 (TCC+iCloud hardening data patch)</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -2313,27 +2313,9 @@
 				<key>Arch</key>
 				<string>Any</string>
 				<key>BundlePath</key>
-				<string>VirtualSMC.kext</string>
-				<key>Comment</key>
-				<string>V1.3.9</string>
-				<key>Enabled</key>
-				<true/>
-				<key>ExecutablePath</key>
-				<string>Contents/MacOS/VirtualSMC</string>
-				<key>MaxKernel</key>
-				<string></string>
-				<key>MinKernel</key>
-				<string></string>
-				<key>PlistPath</key>
-				<string>Contents/Info.plist</string>
-			</dict>
-			<dict>
-				<key>Arch</key>
-				<string>Any</string>
-				<key>BundlePath</key>
 				<string>IntelHybridCores.kext</string>
 				<key>Comment</key>
-				<string>V0.7.0 | 0.2.0 (25G342) - P/E scheduling</string>
+				<string>0.8.0 (25G342) - P/E scheduling</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -2351,7 +2333,7 @@
 				<key>BundlePath</key>
 				<string>AMFIPass.kext</string>
 				<key>Comment</key>
-				<string>V1.4.1 - disabled AND gated to macOS &lt;=15: it panics macOS 26 (WindowServer display-init abort)</string>
+				<string>V1.4.1</string>
 				<key>Enabled</key>
 				<false/>
 				<key>ExecutablePath</key>
@@ -2405,7 +2387,7 @@
 				<key>BundlePath</key>
 				<string>BTLEAdvFixup.kext</string>
 				<key>Comment</key>
-				<string>V0.9.12 | 0.7.0-beta.3</string>
+				<string>0.9.12 (Tahoe)</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -2423,7 +2405,7 @@
 				<key>BundlePath</key>
 				<string>ForbiddenItlwm.kext</string>
 				<key>Comment</key>
-				<string>V0.7.0-beta.3</string>
+				<string>0.7.0 beta.3 (Tahoe)</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -2513,7 +2495,7 @@
 				<key>BundlePath</key>
 				<string>RealtekRTL8111.kext</string>
 				<key>Comment</key>
-				<string>V3.0.4</string>
+				<string>3.0.4</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -2536,6 +2518,24 @@
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/RestrictEvents</string>
+				<key>MaxKernel</key>
+				<string></string>
+				<key>MinKernel</key>
+				<string></string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>Any</string>
+				<key>BundlePath</key>
+				<string>VirtualSMC.kext</string>
+				<key>Comment</key>
+				<string>V1.3.9</string>
+				<key>Enabled</key>
+				<true/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/VirtualSMC</string>
 				<key>MaxKernel</key>
 				<string></string>
 				<key>MinKernel</key>
@@ -2621,7 +2621,7 @@
 				<key>BundlePath</key>
 				<string>SMCNvidiaGPU.kext</string>
 				<key>Comment</key>
-				<string>V2.2</string>
+				<string>V2.1</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -2873,7 +2873,7 @@
 				<key>BundlePath</key>
 				<string>TGLDmic.kext</string>
 				<key>Comment</key>
-				<string>V0.9.0 | Intel SOF DSP DMIC -&gt; Internal Microphone (TGLDmic)</string>
+				<string>0.9.1 - Intel SOF DSP DMIC, microphone internal</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -3168,7 +3168,7 @@
 		<key>Debug</key>
 		<dict>
 			<key>AppleDebug</key>
-			<false/>
+			<true/>
 			<key>ApplePanic</key>
 			<true/>
 			<key>DisableWatchDog</key>
@@ -3177,10 +3177,12 @@
 			<integer>0</integer>
 			<key>DisplayLevel</key>
 			<integer>2147483650</integer>
+			<key>LogModules</key>
+			<string>*</string>
 			<key>SysReport</key>
 			<false/>
 			<key>Target</key>
-			<integer>0</integer>
+			<integer>3</integer>
 		</dict>
 		<key>Entries</key>
 		<array/>
@@ -3336,7 +3338,7 @@
 				AAAAAAAAAAAAAAAAAAA=
 				</data>
 				<key>boot-args</key>
-				<string>alcid=11 -allow3d ctrsmt=off -ibtcompatbeta revpatch=sbvmm nvfb=1 nvaccel=1 nvfbheads=4 nvfbhidpi=1 nvrmacpibl=1 gfxrst=4 amfi_get_out_of_my_way=0x1 amfi=0x84 amfipresence=0x1 ipc_control_port_options=0 nvrmtgp=1 nvrmgps=1 nvrmnvpcf=1 -btleadv -itlawdliface -itlawdlnativeup -itlawdlcoexrx -itlawdlcoextx -itlawdlcoexmulti -itlawdlcoexdata -itlawdlmitx -itlawdlelicit -itlawdlcaps -itlawdlsvcmerge -itlawdlawsync itlawdlintcoal=4 -itlawdlcoexbatx -itlawdlcoexpeerpause itlawdltxqueue=4096 -tgldmic -hcresolve hcboost=2048 nmhdavol=1</string>
+				<string>alcid=11 -allow3d ctrsmt=off -ibtcompatbeta revpatch=sbvmm nvfb=1 nvaccel=1 nvfbheads=4 nvfbhidpi=1 nvrmacpibl=1 gfxrst=4 amfi_get_out_of_my_way=0x1 amfi=0x80 ipc_control_port_options=0 nvrmtgp=1 nvrmgps=1 nvrmnvpcf=1 -btleadv -itlawdlcoexprobe -itlawdliface -itlawdlnativeup -itlawdlcoexrx -itlawdlcoextx -itlawdlcoexmulti -itlawdlcoexdata -itlawdlmitx -itlawdlelicit -itlawdlcaps -itlawdlsvcmerge -itlawdlawsync itlawdlintcoal=4 -itlawdlcoexbatx -itlawdlcoexpeerpause -itlawdlcoexbatrace itlawdltxqueue=4096 -tgldmic -hcresolve hcboost=2048 nmhdavol=1 amfipresence=0x2 hdauinputs=0 hdaubootargs=1</string>
 				<key>csr-active-config</key>
 				<data>
 				QwoAAA==
@@ -3495,11 +3497,11 @@
 			<key>AudioCodec</key>
 			<integer>0</integer>
 			<key>AudioDevice</key>
-			<string>PciRoot(0x0)/Pci(0x1b,0x0)</string>
+			<string>PciRoot(0x0)/Pci(0x1f,0x3)</string>
 			<key>AudioOutMask</key>
-			<integer>1</integer>
+			<integer>-1</integer>
 			<key>AudioSupport</key>
-			<false/>
+			<true/>
 			<key>DisconnectHda</key>
 			<false/>
 			<key>MaximumGain</key>
@@ -3509,11 +3511,11 @@
 			<key>MinimumAudibleGain</key>
 			<integer>-55</integer>
 			<key>PlayChime</key>
-			<string>Auto</string>
+			<string>Enabled</string>
 			<key>ResetTrafficClass</key>
 			<false/>
 			<key>SetupDelay</key>
-			<integer>0</integer>
+			<integer>100</integer>
 		</dict>
 		<key>ConnectDrivers</key>
 		<true/>
@@ -3566,6 +3568,14 @@
 				<false/>
 				<key>Path</key>
 				<string>ResetNvramEntry.efi</string>
+			</dict>
+			<dict>
+				<key>Arguments</key>
+				<string>--force-device=PciRoot(0x0)/Pci(0x1f,0x3) --force-codec=0</string>
+				<key>Enabled</key>
+				<true/>
+				<key>Path</key>
+				<string>AudioDxe.efi</string>
 			</dict>
 		</array>
 		<key>Input</key>
